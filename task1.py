@@ -18,3 +18,8 @@ Enter actual : 14
 The percent difference is 16.67%
 ```
 '''
+expected = float(input("Enter expected"))
+actual = float(input("Enter actual"))
+
+answer = ((actual - expected) / expected) * 100
+print(f"the percent difference is: {answer}%")
