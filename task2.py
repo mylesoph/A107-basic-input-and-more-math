@@ -24,3 +24,16 @@ Your final amount is $39152.94
 You earned $14152.94 interest
 ```
 '''
+principal = float(input("Enter the Principal: "))
+rate = float(input("Enter the annual interest rate as a percent: "))
+compounds = int(input("Enter the number of compounding periods: "))
+time = float(input("How long is the investment period in years: "))
+
+rate = rate / 100
+
+amount = principal * (1 + rate / compounds) ** (compounds * time)
+
+interest = amount - principal
+
+print(f"Your final amount is ${amount}")
+print(f"You earned ${interest} interest")
