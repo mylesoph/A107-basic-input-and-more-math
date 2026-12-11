@@ -27,4 +27,17 @@ Enter the length of side c: 12
 Your half perimeter is 14.5
 The area of your triangle is 29.342
 '''
+import math 
 
+a = float(input("Enter the length of side a: "))
+b = float(input("Enter the length of side b: "))
+c = float(input("Enter the length of side c: "))
+
+
+half = (a + b + c) / 2
+
+area = math.sqrt(half * (half - a) * (half - b) * (half - c))
+
+
+print(f"Your half perimeter is {half}")
+print(f"The area of your triangle is {area}")

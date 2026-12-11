@@ -15,3 +15,12 @@ Enter a length in centimeters: 32
 32 centimeters is 1 feet and 1 inches
 ```
 """
+import math 
+
+cm = float(input("Enter a length in centimeteres: "))
+
+total_inches = cm / 2.54
+feet = math.floor(total_inches / 12)
+inches = round(total_inches % 12)
+
+print(f"{cm:g} centimeters is {feet} feet and {inches} inches")
